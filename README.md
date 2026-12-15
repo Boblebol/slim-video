@@ -124,7 +124,7 @@ flowchart LR
 
 <!-- CONTRIBDEX:START -->
 <p align="center">
-  <a href="https://github.com/Boblebol"><img src="./.contribdex/chibi/boblebol.svg" width="84" alt="Boblebol (PRISM · 153 pts)" /></a>
+  <a href="https://github.com/Boblebol"><img src="./.contribdex/chibi/boblebol.svg" width="84" alt="Boblebol (PRISM · 170 pts)" /></a>
 </p>
 <p align="center"><sub><a href="https://github.com/Boblebol">@Boblebol</a></sub></p>
 <!-- CONTRIBDEX:END -->

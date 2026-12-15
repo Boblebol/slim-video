@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-15T15:12:49.323Z",
+  "generatedAt": "2026-12-15T15:15:40.752Z",
   "repo": {
     "provider": "github",
     "fullName": "Boblebol/slim-video",
@@ -42,7 +42,7 @@
       "bio": "Creator of slim-video — Apple Silicon VideoToolbox HEVC transcoder and collapsible TUI.",
       "avatarUrl": "https://avatars.githubusercontent.com/u/10797812?v=4",
       "profileUrl": "https://github.com/Boblebol",
-      "currentScore": 153,
+      "currentScore": 170,
       "highestRarity": "prism",
       "cards": [
         {
