@@ -1,0 +1,25 @@
+# ContribDex configuration — https://github.com/Boblebol/contribdex/blob/main/docs/USAGE.md
+theme:
+  preset: collector
+  mode: dark
+
+project:
+  name: slim-video
+  tagline: Apple Silicon hardware-accelerated H.264 to HEVC x265 batch video transcoder.
+  description: Save 40-65% storage at 15-30x real-time speed via VideoToolbox with 20s sample estimation, bit-exact audio, and SSD staging.
+  homepage: https://pypi.org/project/slim-video/
+  highlights:
+    - Apple Silicon VideoToolbox
+    - 20s Sample Estimation
+    - Bit-Exact Audio
+  links:
+    - label: PyPI Package
+      url: https://pypi.org/project/slim-video/
+
+defaultType: colorless
+types:
+  Boblebol: metal
+languageTypes:
+  python: water
+descriptions:
+  Boblebol: "Creator of slim-video — Apple Silicon VideoToolbox HEVC transcoder and collapsible TUI."

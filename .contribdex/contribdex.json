@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-12-15T15:12:49.323Z",
+  "repo": {
+    "provider": "github",
+    "fullName": "Boblebol/slim-video",
+    "description": "Smart, hardware-accelerated H.264 to HEVC/x265 batch transcoder for Apple Silicon with sample estimation & collapsible TUI.",
+    "primaryLanguage": "Python",
+    "stars": 0,
+    "url": "https://github.com/Boblebol/slim-video",
+    "latestRelease": "v1.5.2"
+  },
+  "site": {
+    "theme": {
+      "preset": "collector",
+      "mode": "dark"
+    },
+    "project": {
+      "name": "slim-video",
+      "tagline": "Apple Silicon hardware-accelerated H.264 to HEVC x265 batch video transcoder.",
+      "description": "Save 40-65% storage at 15-30x real-time speed via VideoToolbox with 20s sample estimation, bit-exact audio, and SSD staging.",
+      "homepage": "https://pypi.org/project/slim-video/",
+      "links": [
+        {
+          "label": "PyPI Package",
+          "url": "https://pypi.org/project/slim-video/"
+        }
+      ],
+      "highlights": [
+        "Apple Silicon VideoToolbox",
+        "20s Sample Estimation",
+        "Bit-Exact Audio"
+      ]
+    }
+  },
+  "nextSerial": 4,
+  "contributors": {
+    "github:10797812": {
+      "id": "github:10797812",
+      "login": "Boblebol",
+      "name": "Boblebol",
+      "bio": "Creator of slim-video — Apple Silicon VideoToolbox HEVC transcoder and collapsible TUI.",
+      "avatarUrl": "https://avatars.githubusercontent.com/u/10797812?v=4",
+      "profileUrl": "https://github.com/Boblebol",
+      "currentScore": 153,
+      "highestRarity": "prism",
+      "cards": [
+        {
+          "serial": 1,
+          "rarity": "common",
+          "stage": 0,
+          "evolvesFrom": null,
+          "hp": 50,
+          "type": "metal",
+          "scoreAtUnlock": 1,
+          "attacks": [
+            {
+              "name": "Static Check",
+              "cost": 1,
+              "damage": 20,
+              "metric": ""
+            },
+            {
+              "name": "Alloy Lock",
+              "cost": 2,
+              "damage": 60,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 1,
+            "prsMerged": 0,
+            "issuesClosed": 0,
+            "additions": 687,
+            "deletions": 221
+          },
+          "unlockedAt": "2026-12-15T15:12:49.323Z",
+          "releaseTag": "v1.5.2"
+        },
+        {
+          "serial": 2,
+          "rarity": "holo",
+          "stage": 1,
+          "evolvesFrom": "Boblebol (Common)",
+          "hp": 90,
+          "type": "metal",
+          "scoreAtUnlock": 30,
+          "attacks": [
+            {
+              "name": "Iron Build",
+              "cost": 1,
+              "damage": 40,
+              "metric": ""
+            },
+            {
+              "name": "Alloy Lock",
+              "cost": 2,
+              "damage": 100,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 5,
+            "prsMerged": 1,
+            "issuesClosed": 0,
+            "additions": 2694,
+            "deletions": 865
+          },
+          "unlockedAt": "2026-12-15T15:12:49.323Z",
+          "releaseTag": "v1.5.2"
+        },
+        {
+          "serial": 3,
+          "rarity": "prism",
+          "stage": 2,
+          "evolvesFrom": "Boblebol (Holo)",
+          "hp": 150,
+          "type": "metal",
+          "scoreAtUnlock": 153,
+          "attacks": [
+            {
+              "name": "Static Check",
+              "cost": 2,
+              "damage": 80,
+              "metric": ""
+            },
+            {
+              "name": "Kernel Forge",
+              "cost": 3,
+              "damage": 140,
+              "metric": ""
+            }
+          ],
+          "statsSnapshot": {
+            "commits": 26,
+            "prsMerged": 3,
+            "issuesClosed": 0,
+            "additions": 13740,
+            "deletions": 4414
+          },
+          "unlockedAt": "2026-12-15T15:12:49.323Z",
+          "releaseTag": "v1.5.2"
+        }
+      ]
+    }
+  }
+}
